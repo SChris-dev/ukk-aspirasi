@@ -13,8 +13,8 @@ export default function AdminLayout() {
     <div className="admin-layout">
       <aside className="sidebar">
         <div className="sidebar-brand">
-          <div className="sidebar-brand-text">Admin Panel</div>
-          <div className="sidebar-brand-sub">Pengaduan Sarana</div>
+          <div className="sidebar-brand-text">SaranKu TJP</div>
+          <div className="sidebar-brand-sub">Panel Admin</div>
         </div>
         <ul className="sidebar-nav">
           <li><NavLink to="/admin/dashboard">📊 Dashboard</NavLink></li>

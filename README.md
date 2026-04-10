@@ -1,6 +1,6 @@
-# Aplikasi Pengaduan Sarana Sekolah
+# SaranKu TJP — Aplikasi Pengaduan Sarana Sekolah
 
-Aplikasi web untuk menyampaikan pengaduan dan aspirasi terkait sarana dan prasarana sekolah. Dibuat sebagai proyek **UKK (Ujian Kompetensi Keahlian) Paket 3 — Rekayasa Perangkat Lunak**.
+Aplikasi web untuk menyampaikan pengaduan dan aspirasi terkait sarana dan prasarana SMK TJP. Dibuat sebagai proyek **UKK (Ujian Kompetensi Keahlian) Paket 3 — Rekayasa Perangkat Lunak**.
 
 ## Fitur Utama
 

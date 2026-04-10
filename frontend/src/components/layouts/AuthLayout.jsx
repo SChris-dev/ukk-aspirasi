@@ -14,7 +14,7 @@ export default function AuthLayout() {
         <div className="auth-brand">
           <div className="auth-brand-icon">📢</div>
           <div className="auth-brand-text">
-            Pengaduan<br />Sarana Sekolah
+            SaranKu<br />TJP
           </div>
         </div>
         <Outlet />

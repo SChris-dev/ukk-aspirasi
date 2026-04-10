@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import api from '../../services/api';
 
-const SYSTEM_PROMPT_TEMPLATE = `Kamu adalah asisten chatbot untuk Aplikasi Pengaduan Sarana Sekolah.
+const SYSTEM_PROMPT_TEMPLATE = `Kamu adalah asisten chatbot untuk SaranKu TJP (Aplikasi Pengaduan Sarana SMK TJP).
 Kamu membantu siswa untuk:
 1. Melihat daftar aspirasi mereka
 2. Mengirim aspirasi baru (kumpulkan: kategori, lokasi, keterangan)
@@ -28,7 +28,7 @@ Selalu sopan dan gunakan bahasa Indonesia.`;
 
 export default function ChatPanel({ onClose }) {
   const [messages, setMessages] = useState([
-    { role: 'assistant', content: 'Halo! Saya asisten pengaduan sarana sekolah. Saya bisa membantu Anda:\n\n• Melihat daftar aspirasi\n• Mengirim aspirasi baru\n• Mengecek status aspirasi\n\nAda yang bisa saya bantu?' }
+    { role: 'assistant', content: 'Halo! Saya asisten SaranKu TJP. Saya bisa membantu Anda:\n\n• Melihat daftar aspirasi\n• Mengirim aspirasi baru\n• Mengecek status aspirasi\n\nAda yang bisa saya bantu?' }
   ]);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
@@ -141,7 +141,7 @@ export default function ChatPanel({ onClose }) {
   return (
     <div className="chat-panel">
       <div className="chat-header">
-        <span className="chat-header-title">Asisten Pengaduan</span>
+        <span className="chat-header-title">Asisten SaranKu</span>
         <button className="chat-close" onClick={onClose}>✕</button>
       </div>
       <div className="chat-messages">

@@ -17,7 +17,7 @@ export default function StudentLayout() {
     <div className="student-layout">
       <nav className="navbar">
         <NavLink to="/dashboard" className="navbar-brand">
-          📢 Pengaduan Sarana
+          📢 SaranKu TJP
         </NavLink>
         <ul className="navbar-links">
           <li><NavLink to="/dashboard">Dashboard</NavLink></li>
